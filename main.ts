@@ -47,39 +47,39 @@ const CANDIDATES: { text: string; note: string }[] = [
     // Classic French: nutty butter, Gruyere, chives, tomato. The
     // variation pair (smoky mushroom, green goddess) is inventive but
     // uses ordinary pans and ingredients a beginner already owns.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 5 minutes, serves 1\n3 large eggs \u00b7 1 tbsp cold water \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp butter \u00b7 30 g grated Gruy\u00e8re \u00b7 1 tbsp chopped chives \u00b7 2 tbsp diced tomato, seeds out\n1. Whisk eggs, water, salt, pepper 20 sec until one pale gold, no streaks.\n2. Melt butter in a 20 cm non-stick pan, medium heat, 1 min, until foaming and nutty \u2014 never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Scatter cheese, chives, tomato over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Smoky mushroom: fry 3 sliced mushrooms in the butter 2 min first, add a pinch of smoked paprika.\n\u2022 Green goddess: swap Gruy\u00e8re for 2 tbsp feta and a handful of spinach, wilted 30 sec.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams the eggs fluffy.\n2. Take it off the heat while the top still glistens \u2014 it finishes on the plate, never rubbery.\n3. Butter foaming, not brown, is what turns the outside golden, never bitter.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (5 min)\n3 large eggs, 1 tbsp water, \u00bc tsp salt, pinch pepper, 1 tbsp butter, 30 g Gruyere, 1 tbsp chives, 2 tbsp tomato, seeds out\n1. Whisk eggs, water, salt, pepper 20 sec until pale gold.\n2. Melt butter in a 20 cm pan, medium heat, 1 min, until foaming and nutty, never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Scatter cheese, chives, tomato over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Smoky mushroom: fry 3 sliced mushrooms in the butter 2 min, plus smoked paprika.\n- Green goddess: swap Gruyere for 2 tbsp feta and spinach, wilted 30 sec.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams eggs fluffy.\n2. Take it off the heat while the top still glistens; it finishes on the plate, never rubbery.\n3. Butter foaming, not brown, is golden outside, never bitter.",
     note: "classic French, Gruyere + chive + tomato",
   },
   {
     // Comforting and familiar: mature Cheddar, ham, spring onion. The
     // Spanish variation adds potato and paprika; the herb-garden one
     // leans on fresh herbs instead of meat.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 5 minutes, serves 1\n3 large eggs \u00b7 1 tbsp milk \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp butter \u00b7 30 g grated mature Cheddar \u00b7 2 tbsp diced ham \u00b7 1 spring onion, sliced\n1. Whisk eggs, milk, salt, pepper 20 sec until one pale gold, no streaks.\n2. Melt butter in a 20 cm non-stick pan, medium heat, 1 min, until foaming \u2014 never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Scatter Cheddar, ham and spring onion over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Spanish: fold in 3 tbsp diced fried potato and a pinch of smoked paprika instead of ham.\n\u2022 Herb garden: swap ham for 1 tbsp each chopped parsley, dill and chives.\nTIPS\n1. Milk + a 20-sec whisk makes the eggs rich and fluffy, never flat.\n2. Take it off the heat while the top still glistens \u2014 it finishes on the plate, never rubbery.\n3. Grate the cheese fine so it melts in seconds and the fold stays golden.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (5 min)\n3 large eggs, 1 tbsp milk, \u00bc tsp salt, pinch pepper, 1 tbsp butter, 30 g Cheddar, 2 tbsp ham, 1 spring onion, sliced\n1. Whisk eggs, milk, salt, pepper 20 sec until pale gold.\n2. Melt butter in a 20 cm pan, medium heat, 1 min, until foaming, never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Scatter Cheddar, ham and spring onion over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Spanish: fold in 3 tbsp diced fried potato and smoked paprika instead of ham.\n- Herb garden: swap ham for 1 tbsp each parsley, dill and chives.\nTIPS\n1. Milk + a 20-sec whisk makes the eggs rich and fluffy, never flat.\n2. Take it off the heat while the top still glistens; it finishes on the plate, never rubbery.\n3. Grate the cheese fine so it melts in seconds and the fold stays golden.",
     note: "Cheddar, ham + spring onion",
   },
   {
     // Mushrooms fried first in the butter, Swiss and thyme. The extra
     // two minutes of frying is the only draft that cooks its filling
     // before the eggs go in, which is a real technique difference.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 6 minutes, serves 1\n3 large eggs \u00b7 1 tbsp cold water \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp butter \u00b7 3 button mushrooms, sliced \u00b7 30 g grated Swiss cheese \u00b7 1 tsp chopped thyme\n1. Whisk eggs, water, salt, pepper 20 sec until one pale gold, no streaks.\n2. Fry mushrooms in the butter in a 20 cm non-stick pan, medium heat, 2 min, until golden at the edges.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Scatter Swiss and thyme over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Truffle: swap thyme for a drizzle of truffle oil and a shaving of Parmesan.\n\u2022 Forest: swap mushrooms for a handful of spinach and 2 tbsp crumbled goat cheese.\nTIPS\n1. Fry the mushrooms first so their water cooks off and the eggs stay fluffy.\n2. Take it off the heat while the top still glistens \u2014 it finishes on the plate, never rubbery.\n3. Medium heat, never high: high heat browns the butter and turns eggs tough.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (6 min)\n3 large eggs, 1 tbsp water, \u00bc tsp salt, pinch pepper, 1 tbsp butter, 3 mushrooms, sliced, 30 g Swiss cheese, 1 tsp thyme\n1. Whisk eggs, water, salt, pepper 20 sec until pale gold.\n2. Fry mushrooms in the butter in a 20 cm pan, medium heat, 2 min, until golden at the edges.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Scatter Swiss and thyme over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Truffle: swap thyme for a drizzle of truffle oil and a shaving of Parmesan.\n- Forest: swap mushrooms for spinach and 2 tbsp goat cheese.\nTIPS\n1. Fry the mushrooms first so their water cooks off and the eggs stay fluffy.\n2. Take it off the heat while the top still glistens; it finishes on the plate, never rubbery.\n3. Medium heat, never high: high heat browns the butter and turns eggs tough.",
     note: "mushroom + Swiss, filling fried first",
   },
   {
     // Pizza-style: olive oil instead of butter, torn mozzarella, tomato
     // and basil. The pesto variation seasons the eggs themselves.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 5 minutes, serves 1\n3 large eggs \u00b7 1 tbsp cold water \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp olive oil \u00b7 30 g torn mozzarella \u00b7 2 tbsp diced tomato, seeds out \u00b7 4 basil leaves, torn\n1. Whisk eggs, water, salt, pepper 20 sec until one pale gold, no streaks.\n2. Warm the oil in a 20 cm non-stick pan, medium heat, 1 min, until it shimmers.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Scatter mozzarella, tomato and basil over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Margherita melt: add 1 tbsp tomato passata under the cheese and a pinch of oregano.\n\u2022 Pesto: swap basil for 1 tsp green pesto swirled into the eggs before pouring.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams the eggs fluffy.\n2. Take it off the heat while the top still glistens \u2014 it finishes on the plate, never rubbery.\n3. Tear, never chop, the mozzarella and basil: they melt soft and keep the fold golden.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (5 min)\n3 large eggs, 1 tbsp water, \u00bc tsp salt, pinch pepper, 1 tbsp olive oil, 30 g mozzarella, 2 tbsp tomato, seeds out, 4 basil leaves\n1. Whisk eggs, water, salt, pepper 20 sec until pale gold.\n2. Warm the oil in a 20 cm pan, medium heat, 1 min, until it shimmers.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Scatter mozzarella, tomato and basil over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Margherita melt: add 1 tbsp passata under the cheese, pinch of oregano.\n- Pesto: swap basil for 1 tsp green pesto swirled into the eggs.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams eggs fluffy.\n2. Take it off the heat while the top still glistens; it finishes on the plate, never rubbery.\n3. Tear, never chop, the mozzarella and basil: they melt soft and keep the fold golden.",
     note: "tomato, mozzarella + basil, olive oil",
   },
   {
     // Brunch-luxury: smoked salmon and cream cheese, dill. The salmon
     // goes in last and off the fiercest heat, so it stays silky.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 5 minutes, serves 1\n3 large eggs \u00b7 1 tbsp cold water \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp butter \u00b7 2 tbsp cream cheese \u00b7 30 g smoked salmon, torn \u00b7 1 tbsp chopped dill\n1. Whisk eggs, water, salt, pepper 20 sec until one pale gold, no streaks.\n2. Melt butter in a 20 cm non-stick pan, medium heat, 1 min, until foaming and nutty \u2014 never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Dot cream cheese over one half, lay on salmon and dill. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Nordic: swap dill for chives and add a squeeze of lemon over the salmon.\n\u2022 Brunch: swap salmon for 2 tbsp diced avocado and a pinch of chilli flakes.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams the eggs fluffy.\n2. Take it off the heat while the top still glistens \u2014 the salmon warms through on the plate, never rubbery.\n3. Add the salmon last and off the fiercest heat, so it stays silky and the eggs golden.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (5 min)\n3 large eggs, 1 tbsp water, \u00bc tsp salt, pinch pepper, 1 tbsp butter, 2 tbsp cream cheese, 30 g smoked salmon, 1 tbsp dill\n1. Whisk eggs, water, salt, pepper 20 sec until pale gold.\n2. Melt butter in a 20 cm pan, medium heat, 1 min, until foaming and nutty, never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Dot cream cheese on one half, lay on salmon, dill. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Nordic: swap dill for chives, lemon over the salmon.\n- Brunch: swap salmon for diced avocado and chilli flakes.\nTIPS\n1. Cold water + a 20-sec whisk whips in air that steams eggs fluffy.\n2. Take it off the heat while the top still glistens; the salmon warms through on the plate, never rubbery.\n3. Add the salmon last, off the fiercest heat, so it stays silky and the eggs golden.",
     note: "smoked salmon + cream cheese, dill",
   },
   {
     // Boldest variation: kimchi and Cheddar. Squeezing the kimchi dry
     // is a real, load-bearing technique note a beginner would miss.
-    text: "ONE PAN, ONE PERFECT OMELETTE \u2014 3 eggs, 5 minutes, serves 1\n3 large eggs \u00b7 1 tbsp cold water \u00b7 \u00bc tsp salt \u00b7 pinch pepper \u00b7 1 tbsp butter \u00b7 2 tbsp chopped kimchi, squeezed dry \u00b7 30 g grated Cheddar \u00b7 1 spring onion, sliced\n1. Whisk eggs, water, salt, pepper 20 sec until one pale gold, no streaks.\n2. Melt butter in a 20 cm non-stick pan, medium heat, 1 min, until foaming \u2014 never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly, scraping the base, 30 sec, until soft curds form and the top stays wet.\n4. Scatter kimchi, Cheddar and spring onion over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a warm plate. Rest 20 sec. Eat at once.\nVARIATIONS\n\u2022 Gochujang: whisk 1 tsp gochujang into the eggs for a smoky chilli hum.\n\u2022 Breakfast: swap kimchi for 2 tbsp diced cooked bacon and a pinch of smoked paprika.\nTIPS\n1. Squeeze the kimchi dry first, or its brine makes the eggs watery, never fluffy.\n2. Take it off the heat while the top still glistens \u2014 it finishes on the plate, never rubbery.\n3. Medium heat, never high: high heat burns the kimchi's sugars and turns eggs tough.",
+    text: "ONE PAN, ONE PERFECT OMELETTE (5 min)\n3 large eggs, 1 tbsp water, \u00bc tsp salt, pinch pepper, 1 tbsp butter, 2 tbsp kimchi, squeezed dry, 30 g Cheddar, 1 spring onion\n1. Whisk eggs, water, salt, pepper 20 sec until pale gold.\n2. Melt butter in a 20 cm pan, medium heat, 1 min, until foaming, never brown.\n3. Pour in eggs. Wait 10 sec, then stir slowly 30 sec, scraping the base, until soft curds form, top still wet.\n4. Scatter kimchi, Cheddar and spring onion over one half. Cook 30 sec, no stirring, until edges set.\n5. Tilt pan, fold empty half over, slide onto a plate. Rest 20 sec. Eat at once.\nVARIATIONS\n- Gochujang: whisk 1 tsp gochujang into the eggs for smoky heat.\n- Breakfast: swap kimchi for diced cooked bacon and smoked paprika.\nTIPS\n1. Squeeze the kimchi dry first, or its brine makes the eggs watery, never fluffy.\n2. Take it off the heat while the top still glistens; it finishes on the plate, never rubbery.\n3. Medium heat, never high: high heat burns the sugars, turns eggs tough.",
     note: "kimchi + Cheddar, boldest variation",
   },
 ];
@@ -97,7 +97,7 @@ const DELICIOUS_WORDS = [
   "silky",
   "rich",
   "smoky",
-  "gruy\u00e8re",
+  "gruyere",
   "cheddar",
   "mozzarella",
   "salmon",
@@ -149,7 +149,10 @@ function scoreCandidate(text: string): {
   const pinch = /pinch/i.test(text) ? 1 : 0;
   const times = (text.match(/\d+\s*(sec|min)/gi) ?? []).length;
   const heat = /medium heat/i.test(text) ? 2 : 0;
-  const steps = (text.match(/^[1-5]\./gm) ?? []).length;
+  // Cooking steps live before VARIATIONS; the tips are numbered too,
+  // so count steps only in the head of the text.
+  const head = text.split("VARIATIONS")[0];
+  const steps = (head.match(/^[1-5]\. (Whisk|Melt|Fry|Warm|Pour|Scatter|Dot|Tilt)/gm) ?? []).length;
   parts.completeness = Math.min(40, amounts * 2 + pinch * 2 + times * 2 + heat + steps * 2);
 
   // 2. Deliciousness (up to 25): the fat, the melt, the colour, the
@@ -168,7 +171,7 @@ function scoreCandidate(text: string): {
 
   // 4. Inventive variations (up to 10): two variations present, and how
   //    inventive they read while staying workable in an ordinary pan.
-  const variations = (text.match(/\u2022 /g) ?? []).length;
+  const variations = (text.match(/^- /gm) ?? []).length;
   parts.variations = Math.min(
     10,
     variations * 2 + Math.min(6, countMatches(text, INVENTIVE_WORDS)),
@@ -204,14 +207,14 @@ function pickBest(): { text: string; score: number; note: string } {
 function main(): void {
   // Show the whole table, so the pick is auditable: every draft, its
   // score and its length, best first by score, then by draft order.
-  const scored = CANDIDATES.map((candidate) => ({
-    ...candidate,
-    ...scoreCandidate(candidate.text),
-  })).sort((a, b) => b.score - a.score);
+  const scored = CANDIDATES.map((candidate) => {
+    const { total, parts } = scoreCandidate(candidate.text);
+    return { ...candidate, score: total, parts };
+  }).sort((a, b) => b.score - a.score);
   for (const entry of scored) {
     const bytes = Buffer.byteLength(entry.text, "utf8");
     console.log(
-      `  ${entry.score} pts, ${entry.text.length} chars, ${bytes} bytes — ${entry.note}`,
+      `  ${entry.score} pts (C${entry.parts.completeness} D${entry.parts.delicious} L${entry.parts.clarity} V${entry.parts.variations} F${entry.parts.fluffy}), ${entry.text.length} chars, ${bytes} bytes — ${entry.note}`,
     );
   }
 
